@@ -10,12 +10,12 @@ const Navbar = () => {
       setIsScrolled(window.scrollY > 50);
       
       // Update active section based on scroll position
-      const sections = ['home', 'about', 'projects', 'contact'];
+      const sections = ['home', 'about', 'experience', 'projects', 'certifications', 'contact'];
       const current = sections.find(section => {
         const element = document.getElementById(section);
         if (element) {
           const rect = element.getBoundingClientRect();
-          return rect.top <= 100 && rect.bottom >= 100;
+          return rect.top <= 150 && rect.bottom >= 150;
         }
         return false;
       });
@@ -40,7 +40,9 @@ const Navbar = () => {
   const navItems = [
     { id: 'home', label: 'Home' },
     { id: 'about', label: 'About' },
+    { id: 'experience', label: 'Experience' },
     { id: 'projects', label: 'Projects' },
+    { id: 'certifications', label: 'Certifications' },
     { id: 'contact', label: 'Contact' }
   ];
 
@@ -54,9 +56,9 @@ const Navbar = () => {
           <div className="flex-shrink-0">
             <button 
               onClick={() => scrollToSection('home')}
-              className="text-2xl font-bold gradient-text hover:scale-105 transition-transform"
+              className="flex items-center justify-center w-10 h-10 rounded-full border-2 border-blue-500 hover:border-purple-500 hover:scale-105 transition-all duration-300"
             >
-              VC
+              <span className="text-sm font-extrabold gradient-text">VC</span>
             </button>
           </div>
 
