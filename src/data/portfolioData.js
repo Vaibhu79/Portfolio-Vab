@@ -1,17 +1,41 @@
+import deepResearchCover from '../assets/deepresearch-cover.svg';
+import ragChatbotCover from '../assets/rag-chatbot-cover.jpg';
+
 export const personalDetails = {
   name: "Vaibhav Choubisa",
-  title: "React Native & Full Stack Developer",
-  tagline: "Building scalable cross-platform mobile apps & high-performance web applications.",
+  title: "Gen/Agentic AI + React Native Full Stack",
+  tagline: "Building scalable React Native mobile apps, full-stack web apps & Gen/Agentic AI systems.",
   location: "Udaipur, Rajasthan",
   email: "vaibhavchoubisa77@gmail.com",
   phone: "+91 9571477013",
   github: "https://github.com/Vaibhu79",
   linkedin: "https://www.linkedin.com/in/vaibhav-choubisa-606a69238/",
   twitter: "https://x.com/Vaibhav9327",
-  bio: "Results-driven React Native and React.js Developer with hands-on experience building scalable cross-platform mobile applications and responsive web interfaces. Proficient in end-to-end mobile app development including real-time features, API integration, booking systems, and role-based user flows. Adept at writing clean, reusable component-based code with a strong focus on performance, UI/UX quality, and ATS-aligned engineering practices."
+  bio: "Results-driven Gen/Agentic AI, React Native, and Full Stack Developer with hands-on experience building scalable cross-platform mobile applications, responsive web interfaces, and LLM-powered agentic workflows. Skilled in multi-agent orchestration with LangChain and LangGraph, grounded RAG/Q&A assistants with FastAPI and Groq, as well as end-to-end mobile engineering including real-time chat, booking systems, and role-based user flows."
 };
 
 export const skillsData = [
+  {
+    category: "Generative & Agentic AI",
+    icon: "🤖",
+    featured: true,
+    skills: [
+      "LangChain",
+      "LangGraph",
+      "Multi-Agent Systems",
+      "RAG / Grounded Q&A",
+      "LCEL Pipelines",
+      "Tool Calling",
+      "Groq API",
+      "Tavily Search API",
+      "Pydantic Structured Output",
+      "Prompt Engineering",
+      "Anti-Hallucination Guardrails",
+      "BeautifulSoup Scraping",
+      "PDF Parsing (pypdf)",
+      "Streamlit"
+    ]
+  },
   {
     category: "Mobile Development",
     icon: "📱",
@@ -85,6 +109,30 @@ export const experiencesData = [
 
 export const projectsData = [
   {
+    id: 6,
+    title: "DeepResearch Studio — Multi-Agent AI Research Assistant",
+    subtitle: "LangChain Multi-Agent AI App",
+    description: "An automated multi-agent deep research pipeline built with LangChain, LangGraph, and Groq LLM. Orchestrates specialized Search, Reader, Writer, and Critic agents to search the live web via Tavily, scrape full pages with BeautifulSoup, synthesize structured reports, and score quality inside an editorial dark-theme Streamlit UI.",
+    category: "ai",
+    image: deepResearchCover,
+    technologies: ["LangChain", "LangGraph", "Groq API", "Tavily API", "LCEL", "Pydantic", "BeautifulSoup4", "Streamlit", "Python"],
+    githubUrl: "https://github.com/Vaibhu79",
+    liveUrl: "https://vab-deepresearch.streamlit.app/",
+    highlights: ["4-Stage Search → Reader → Writer → Critic Pipeline", "Strict Pydantic Tool Schemas & Retry Guardrails", "Live Progress Stepper & Downloadable Markdown Reports"]
+  },
+  {
+    id: 7,
+    title: "Portfolio AI Chatbot — Resume-Grounded RAG Assistant",
+    subtitle: "FastAPI & Groq AI Assistant",
+    description: "A live AI interview assistant integrated directly into this portfolio website. Extracts resume data from PDF using pypdf, parses it into strict Pydantic JSON schemas via Groq LLM (openai/gpt-oss-120b), and answers recruiter questions strictly from verified candidate context with anti-hallucination guardrails.",
+    category: "ai",
+    image: ragChatbotCover,
+    technologies: ["FastAPI", "Groq API", "RAG / Grounded Q&A", "Pydantic", "pypdf", "React.js", "Python", "REST APIs"],
+    githubUrl: "https://github.com/Vaibhu79",
+    liveUrl: null,
+    highlights: ["PDF Resume Extraction & Structured JSON Parsing", "Anti-Hallucination Prompt & HR Interview Guardrails", "Floating React Widget with Local/Render API Routing"]
+  },
+  {
     id: 1,
     title: "Beauty & Beautician On-Demand App",
     subtitle: "React Native Mobile App",
@@ -147,6 +195,18 @@ export const projectsData = [
 ];
 
 export const certificationsData = [
+  {
+    id: 5,
+    title: "Agentic AI Certified Foundations Associate",
+    issuer: "Oracle University",
+    year: "2026",
+    validity: "Nov 10, 2026 – Nov 10, 2028",
+    credentialId: "333193357AAI26OFA",
+    featured: true,
+    badgeColor: "from-red-600 to-orange-600",
+    icon: "🤖",
+    description: "Oracle Certified Foundations Associate credential recognizing foundational competency in Agentic AI concepts and systems."
+  },
   {
     id: 1,
     title: "Cyber Security Certification",

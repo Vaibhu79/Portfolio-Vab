@@ -1,28 +1,28 @@
 import React, { useEffect, useState } from 'react';
 import { personalDetails } from '../data/portfolioData';
 
+const HERO_TITLES = [
+  'React Native & Full-Stack Developer',
+  'Gen AI / Agentic AI Developer',
+  'Full-Stack Web & Mobile Engineer',
+  'Multi-Agent AI Systems Builder'
+];
+
 const Hero = () => {
   const [displayText, setDisplayText] = useState('');
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
-  
-  const titles = [
-    'React Native Developer',
-    'React.js & Express + Node.js Developer',
-    'Cross-Platform Mobile Specialist',
-    'Full-Stack Web & Mobile Engineer'
-  ];
 
   useEffect(() => {
     const typeSpeed = isDeleting ? 70 : 120;
-    const currentTitle = titles[currentIndex];
+    const currentTitle = HERO_TITLES[currentIndex];
     
     const timer = setTimeout(() => {
       if (!isDeleting && displayText === currentTitle) {
         setTimeout(() => setIsDeleting(true), 2000);
       } else if (isDeleting && displayText === '') {
         setIsDeleting(false);
-        setCurrentIndex((prev) => (prev + 1) % titles.length);
+        setCurrentIndex((prev) => (prev + 1) % HERO_TITLES.length);
       } else {
         setDisplayText(
           isDeleting 
@@ -33,7 +33,7 @@ const Hero = () => {
     }, typeSpeed);
 
     return () => clearTimeout(timer);
-  }, [displayText, currentIndex, isDeleting, titles]);
+  }, [displayText, currentIndex, isDeleting]);
 
   const scrollToSection = (id) => {
     const element = document.getElementById(id);
@@ -64,7 +64,7 @@ const Hero = () => {
         <div className="animate-fadeInUp">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-dark-800/80 border border-dark-700/80 text-blue-400 text-sm font-medium mb-8 backdrop-blur-md">
             <span className="w-2 h-2 rounded-full bg-green-400 animate-ping" />
-            <span>Currently Building Mobile & Web Products</span>
+            <span>Building Mobile, Full-Stack & Gen/Agentic AI Products</span>
           </div>
 
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold mb-6 tracking-tight">
@@ -81,7 +81,7 @@ const Hero = () => {
           </div>
           
           <p className="text-lg sm:text-xl text-dark-300 mb-10 max-w-3xl mx-auto leading-relaxed">
-            {personalDetails.tagline} Experienced in building production-grade React Native mobile applications, real-time chat systems, and responsive web platforms.
+            {personalDetails.tagline} Experienced in building production-grade React Native mobile apps, responsive web platforms, multi-agent LangChain/LangGraph workflows, and grounded RAG assistants.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">

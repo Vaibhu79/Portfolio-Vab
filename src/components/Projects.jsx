@@ -27,6 +27,7 @@ const Projects = () => {
 
   const categories = [
     { id: 'all', label: 'All Projects' },
+    { id: 'ai', label: '🤖 AI & Agentic Apps' },
     { id: 'mobile', label: '📱 Mobile Apps (React Native)' },
     { id: 'web', label: '💻 Web Apps (React/Next)' }
   ];
@@ -50,7 +51,7 @@ const Projects = () => {
               Production Projects
             </h2>
             <p className="text-xl text-dark-300 max-w-3xl mx-auto mb-6">
-              Showcasing React Native cross-platform mobile apps & full-stack React web applications
+              Showcasing Gen/Agentic AI systems, React Native cross-platform mobile apps & full-stack React web applications
             </p>
             <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto rounded-full" />
           </div>
@@ -119,7 +120,7 @@ const Projects = () => {
                     </div>
 
                     {/* Technologies Tags */}
-                    <div className="flex flex-wrap gap-1.5 mb-6">
+                    <div className="flex flex-wrap gap-1.5 mb-2">
                       {project.technologies.map((tech, tIdx) => (
                         <span
                           key={tIdx}
@@ -131,6 +132,23 @@ const Projects = () => {
                     </div>
                   </div>
                 </div>
+
+                {/* Project Action Link */}
+                {project.liveUrl && (
+                  <div className="px-6 pb-6 pt-3 border-t border-dark-800/80">
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex w-full items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-500 hover:to-purple-500 text-white text-sm font-semibold shadow-md shadow-blue-500/20 transition-all duration-300"
+                    >
+                      <span>Live Demo</span>
+                      <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                      </svg>
+                    </a>
+                  </div>
+                )}
               </div>
             ))}
           </div>
